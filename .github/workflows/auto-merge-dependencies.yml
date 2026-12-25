@@ -37,7 +37,7 @@ jobs:
 
       - name: Auto approve
         id: autoApprove
-        uses: juliangruber/approve-pull-request-action@6b8b2f82d50cea1e4329bcdfe940a6ceccbe528e # v2
+        uses: juliangruber/approve-pull-request-action@22f010b57f3836d0201a691b397aa993554849a4 # v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           number: ${{ steps.find-pull-request.outputs.number }}
